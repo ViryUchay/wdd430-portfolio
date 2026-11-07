@@ -1,5 +1,3 @@
-import ProjectList from "@/components/ProjectList";
-
 const projects = [
   {
     title: "E-Commerce Dashboard",
@@ -25,7 +23,25 @@ export default function Home() {
           of my recent projects.
         </p>
       </section>
-      <ProjectList projects={projects} />
+      <section className="grid gap-6 md:grid-cols-2">
+        {projects.map((project) => (
+          <article key={project.title} className="rounded-lg border p-6">
+            <h2 className="mb-2 text-xl font-semibold">{project.title}</h2>
+            <p className="mb-4 text-gray-700">{project.description}</p>
+            <p className="mb-4 text-sm text-gray-600">
+              {project.technologies.join(" · ")}
+            </p>
+            <a
+              href={project.link}
+              className="text-blue-600 hover:underline"
+              target="_blank"
+              rel="noreferrer"
+            >
+              View project
+            </a>
+          </article>
+        ))}
+      </section>
     </main>
   );
 }

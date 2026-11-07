@@ -1,24 +1,11 @@
-﻿"use client";
-
-import { useEffect, useState } from "react";
-
-export default function Footer() {
-  const [year, setYear] = useState<number | null>(null);
-
-  useEffect(() => {
-    setYear(new Date().getFullYear());
-  }, []);
+﻿export default function Footer() {
+  const currentYear = new Date().getFullYear(); // Move it out here
 
   return (
-    <footer
-      style={{
-        textAlign: "center",
-        padding: "2rem",
-        color: "#6b7b8f",
-        fontSize: "0.9rem",
-      }}
-    >
-      © {year ?? "----"} My Site
+    <footer className="bg-gray-800 text-white py-4 mt-12">
+      <div className="container mx-auto text-center">
+        <p>Copyright &copy; {currentYear} | Vivian Eze | All rights reserved</p>
+      </div>
     </footer>
   );
 }

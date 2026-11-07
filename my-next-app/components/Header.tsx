@@ -13,8 +13,8 @@ export default function Header() {
       }}
     >
       <strong>My Site</strong>
-      <Link href="/">Home (Server)</Link>
-      <Link href="/projects">Projects (Client)</Link>
+      {/* Concept 5: Next.js <Link> for INTERNAL routes */}
+      <Link href="/">Home</Link>
       <Link href="/about">About</Link>
     </header>
   );
