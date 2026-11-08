@@ -34,5 +34,6 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 ## Deployment URL
-wdd430-portfolio-1j30h4d6a-vivez.vercel.app
+https://wdd430-portfolio-oaumy7d61-vivez.vercel.app/
+
 
