@@ -1,4 +1,4 @@
-﻿import SkillCard from "@/components/SkillCard"; 
+﻿import SkillCard from "@/components/SkillCard";
 
 export default function About() {
   return (
@@ -12,7 +12,6 @@ export default function About() {
 
       <h3 className="text-2xl font-semibold mb-4">My Core Skills</h3>
       <div className="grid gap-4 md:grid-cols-2">
-        {/* CHANGED HERE */}
         <SkillCard
           category="Frontend Development"
           skills={["HTML", "CSS", "JavaScript", "React", "Tailwind CSS"]}
